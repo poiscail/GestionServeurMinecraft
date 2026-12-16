@@ -17,7 +17,9 @@ MAX_LIGNES = 2000
 class App(tk.Tk):
     def __init__(self):
         super().__init__()
-        self.title("Gestion serveur Minecraft")
+        self.title("Balise")
+        try: self.iconbitmap(__import__("os").path.join(getattr(__import__("sys"), "_MEIPASS", __import__("os").path.dirname(__import__("os").path.abspath(__file__))), "icone.ico"))
+        except Exception: pass
         self.geometry("1000x660")
         self.minsize(760, 480)
         self.configure(bg=BG)

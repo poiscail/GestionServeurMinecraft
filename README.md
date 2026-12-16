@@ -1,4 +1,6 @@
-# Gestion Serveur Minecraft
+<img src="logo.png" alt="" width="96">
+
+# Balise
 
 Appli Windows (Python + Tkinter, aucune dépendance) pour piloter un serveur Minecraft : démarrer/arrêter, console en direct avec commandes, joueurs connectés, sauvegardes du monde (manuelles ou automatiques) et gestion du dossier `mods`.
 
